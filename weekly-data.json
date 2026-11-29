@@ -1,92 +1,101 @@
 [
   {
-    "company": "Genesis AI",
-    "amount": 450,
-    "sectors": ["AI", "Robotics", "DeepTech"],
-    "round": "Series A",
-    "hq": "Paris",
-    "investors": ["Premji Invest", "Khosla Ventures", "Eclipse", "Durable Capital Partners", "Bpifrance", "HSG", "NVIDIA", "AMD Ventures", "Zoom", "Samsung Next", "Eric Schmidt", "Eric Yuan", "Jerry Yang", "Xavier Niel", "Zach Kirkhorn", "Business Angels"],
-    "date": "2026-11-20"
-  },
-  {
-    "company": "HoloSolis",
-    "amount": 15,
-    "sectors": ["ClimateTech", "DeepTech"],
-    "round": "Series A",
-    "hq": "Paris",
-    "investors": ["Crédit Agricole", "Calès Technologies", "Forming", "Ecolab"],
-    "date": "2026-11-20"
-  },
-  {
-    "company": "Stryx AI",
-    "amount": 7.7,
-    "sectors": ["DefenseTech", "AI", "Drones", "Robotics"],
+    "company": "Korben",
+    "amount": 10.2,
+    "sectors": ["Robotics", "AI"],
     "round": "Seed",
     "hq": "Paris",
-    "investors": ["Impala", "Armand Thiberge", "Michaël de Lagarde", "Benjamin Benharrosh", "Business Angels"],
-    "date": "2026-11-20"
+    "investors": ["TIRESIAS Angels", "Bpifrance", "Business Angels"],
+    "date": "2026-11-27"
   },
   {
-    "company": "MountAIn",
-    "amount": 7.3,
-    "sectors": ["AI", "Computer Vision", "DeepTech"],
+    "company": "Melia",
+    "amount": 4.5,
+    "sectors": ["CleanTech", "ClimateTech"],
+    "round": "Series A",
+    "hq": "Strasbourg",
+    "investors": ["Les Saules", "50 Partners", "Bpifrance"],
+    "date": "2026-11-27"
+  },
+  {
+    "company": "VirtualBrain",
+    "amount": 4,
+    "sectors": ["AI", "SaaS"],
+    "round": "Series A",
+    "hq": "Marseille",
+    "investors": ["Odyssée Venture", "Sparking Capital", "Óbuda Uni Venture Capital (OUVC)", "Altaïr Capital", "Pragmatech Ventures", "Paris Business Angels", "Side Angels", "Jonathan Anguelov", "Business Angels"],
+    "date": "2026-11-27"
+  },
+  {
+    "company": "Atypique",
+    "amount": 3.7,
+    "sectors": ["FoodTech", "AgriTech"],
+    "round": "Series A",
+    "hq": "Lyon",
+    "investors": ["Banque des Territoires", "Impactivist", "50 Partners Impact"],
+    "date": "2026-11-27"
+  },
+  {
+    "company": "Ulys",
+    "amount": 3.44,
+    "sectors": ["FinTech", "AI", "Blockchain", "Web3"],
     "round": "Seed",
-    "hq": "Meylan",
-    "investors": ["360 Capital", "Supernova Invest", "Crédit Agricole Alpes Développement", "Bpifrance"],
-    "date": "2026-11-20"
+    "hq": "New York",
+    "investors": ["Streamlined Ventures", "Tom Lee", "BitMine", "XBTO Ventures"],
+    "date": "2026-11-27"
   },
   {
-    "company": "Stimuli Technology",
-    "amount": 7,
-    "sectors": ["MedTech", "HealthTech"],
+    "company": "Elysia Bioscience",
+    "amount": 2.7,
+    "sectors": ["BioTech", "DeepTech", "AgriTech", "HealthTech"],
+    "round": "Seed",
+    "hq": "Canéjan",
+    "investors": ["Demea Sustainable Investment", "Crédit Agricole", "Intellagri Capital", "Business Angels"],
+    "date": "2026-11-27"
+  },
+  {
+    "company": "Circul'egg",
+    "amount": 2,
+    "sectors": ["CleanTech", "BioTech", "AgriTech"],
+    "round": "Seed",
+    "hq": "Janzé",
+    "investors": ["Asterion Ventures", "MTF", "Unikalo", "Durieu"],
+    "date": "2026-11-27"
+  },
+  {
+    "company": "Pepina",
+    "amount": 1.4,
+    "sectors": ["PropTech"],
+    "round": "Seed",
+    "hq": "Angers",
+    "investors": ["Mint", "miléun Capital", "François Chollet", "Dominique Herrou", "Business Angels"],
+    "date": "2026-11-27"
+  },
+  {
+    "company": "Catalog",
+    "amount": 0.99,
+    "sectors": ["AI", "SaaS"],
     "round": "Growth Equity",
-    "hq": "Boulogne-Billancourt",
-    "investors": ["Seventure Partners"],
-    "date": "2026-11-20"
+    "hq": "Bordeaux",
+    "investors": ["Undisclosed"],
+    "date": "2026-11-27"
   },
   {
-    "company": "Qluster",
-    "amount": 4.7,
-    "sectors": ["Quantum Computing", "DeepTech"],
-    "round": "Pre-Seed",
-    "hq": "Paris",
-    "investors": ["Quantonation", "Quantum Launchpad", "Bpifrance"],
-    "date": "2026-11-20"
-  },
-  {
-    "company": "Previsia",
-    "amount": 3.8,
-    "sectors": ["InsurTech", "AI", "SaaS"],
-    "round": "Seed",
-    "hq": "Toulouse",
-    "investors": ["IRDI", "ARIS"],
-    "date": "2026-11-20"
-  },
-  {
-    "company": "Speeral",
-    "amount": 2.5,
-    "sectors": ["RetailTech", "AI", "SaaS"],
-    "round": "Seed",
-    "hq": "Nantes",
-    "investors": ["Kima Ventures", "Sonorcap", "Aquiti Ventures", "Atlantique Vendée Investissement", "Pays de la Loire Participations"],
-    "date": "2026-11-20"
-  },
-  {
-    "company": "Revio",
-    "amount": 2.5,
-    "sectors": ["Mobility", "AI", "SaaS"],
+    "company": "Blumana",
+    "amount": 0.75,
+    "sectors": ["AI", "MarTech", "RetailTech", "SaaS"],
     "round": "Seed",
     "hq": "Paris",
-    "investors": ["ISAI", "Kima Ventures", "Business Angels"],
-    "date": "2026-11-20"
+    "investors": ["SideAngels", "Xavier Marvaldi", "Paris Business Angels", "ESSEC Alumni Business Angels", "Sowefund", "Campus Fund", "Inovexus", "Business Angels"],
+    "date": "2026-11-27"
   },
   {
-    "company": "Kosme",
-    "amount": 1.1,
-    "sectors": ["HealthTech", "HRTech", "AI"],
+    "company": "Nimesis Technology",
+    "amount": 0.55,
+    "sectors": ["SpaceTech", "DeepTech", "Aerospace", "DefenseTech", "Hardware"],
     "round": "Pre-Seed",
-    "hq": "Rennes",
-    "investors": ["MBA Mutuelle", "Alban Boyé", "Bpifrance"],
-    "date": "2026-11-20"
+    "hq": "Mécleuves",
+    "investors": ["YEAST", "Business Angels des Grandes Écoles (BADGE)", "Aerospace Angels", "Alsace Business Angels", "Défense Angels", "Business Angels"],
+    "date": "2026-11-27"
   }
 ]
