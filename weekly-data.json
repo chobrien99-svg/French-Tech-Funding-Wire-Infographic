@@ -1,110 +1,74 @@
 [
   {
-    "company": "Priothera",
-    "amount": 83.6,
-    "sectors": ["BioTech", "HealthTech"],
-    "round": "Series B",
-    "hq": "Saint-Louis",
-    "investors": ["Bioqube Ventures", "Korys", "4See Ventures", "Vesalius Biocapital", "SPRIM Global Investments", "Aberdeen", "HealthCap", "Fountain Healthcare Partner"],
-    "date": "2026-12-11"
+    "company": "Calcore",
+    "amount": 29.5,
+    "sectors": ["AI", "Data Centers"],
+    "round": "Seed",
+    "hq": "Paris",
+    "investors": ["Serena", "Impala", "Bpifrance", "Business Angels"],
+    "date": "2026-12-18"
   },
   {
-    "company": "White Circle",
-    "amount": 51.6,
+    "company": "Egle Therapeutics",
+    "amount": 20,
+    "sectors": ["BioTech", "HealthTech", "DeepTech"],
+    "round": "Growth Equity",
+    "hq": "Paris",
+    "investors": ["EQT Life Sciences", "Bpifrance", "Fund+"],
+    "date": "2026-12-18"
+  },
+  {
+    "company": "Lattiqa",
+    "amount": 6.88,
+    "sectors": ["Cybersecurity", "AI"],
+    "round": "Pre-Seed",
+    "hq": "Paris",
+    "investors": ["Pantera Capital", "Emblem"],
+    "date": "2026-12-18"
+  },
+  {
+    "company": "Matys",
+    "amount": 2.58,
+    "sectors": ["AI", "SaaS"],
+    "round": "Pre-Seed",
+    "hq": "Paris",
+    "investors": ["Global Founders Capital", "Drysdale Ventures", "Origins", "Kima Ventures", "OPRTRS CLUB", "Business Angels"],
+    "date": "2026-12-18"
+  },
+  {
+    "company": "Understand Tech",
+    "amount": 1.72,
     "sectors": ["AI", "Cybersecurity"],
-    "round": "Series A",
-    "hq": "Paris",
-    "investors": ["DST Global Partners", "BOND", "QuantumLight", "Abstract", "Saga VC", "BoxGroup", "Hummingbird Ventures", "Factorial", "Ritual", "SV Angel", "Valkyrie Ventures"],
-    "date": "2026-12-11"
+    "round": "Seed",
+    "hq": "Frontignan",
+    "investors": ["Business Angels"],
+    "date": "2026-12-18"
   },
   {
-    "company": "Quobly",
-    "amount": 25,
-    "sectors": ["Quantum Computing", "DeepTech"],
-    "round": "Series A Extension",
-    "hq": "Grenoble",
-    "investors": ["ISALT", "ALC Capital", "Fonds Innovation Défense"],
-    "date": "2026-12-11"
+    "company": "Pelican Health",
+    "amount": 1.26,
+    "sectors": ["MedTech", "HealthTech", "DeepTech"],
+    "round": "Seed",
+    "hq": "La Tronche",
+    "investors": ["Grenoble Angels"],
+    "date": "2026-12-18"
   },
   {
-    "company": "Dotfile",
-    "amount": 10.32,
-    "sectors": ["AI", "FinTech", "SaaS"],
-    "round": "Series A",
-    "hq": "Paris",
-    "investors": ["Proofpoint Capital", "Companyon Ventures", "Seaya Ventures", "Serena Capital", "Hexa"],
-    "date": "2026-12-11"
-  },
-  {
-    "company": "Blynt AI",
-    "amount": 5.16,
-    "sectors": ["AI", "Voice AI"],
+    "company": "Ymago",
+    "amount": 0.54,
+    "sectors": ["BioTech", "DeepTech", "FashionTech"],
     "round": "Pre-Seed",
-    "hq": "Paris",
-    "investors": ["Daphni", "OVNI Capital", "Drysdale Ventures", "Irregular Expressions", "Heartcore Capital", "OPRTRS Club", "Kima Ventures", "Station F", "Arthur Mensch", "Romain Niccoli", "Charles Gorintin", "Cédric O", "Business Angels"],
-    "date": "2026-12-11"
+    "hq": "Bordeaux",
+    "investors": ["Flore Group", "Région Nouvelle-Aquitaine", "Bpifrance"],
+    "date": "2026-12-18"
   },
   {
-    "company": "Scialytics",
-    "amount": 5,
-    "sectors": ["AI", "MedTech", "HealthTech", "Computer Vision"],
-    "round": "Seed",
-    "hq": "Strasbourg",
-    "investors": ["Cosmo N.V.", "Vento", "Sharpstone Capital", "Bpifrance", "Business Angels"],
-    "date": "2026-12-11"
-  },
-  {
-    "company": "Trame Labs",
-    "amount": 3.44,
-    "sectors": ["AI", "FinTech", "SaaS"],
-    "round": "Pre-Seed",
-    "hq": "Paris",
-    "investors": ["SISTAFUND", "Passion Capital", "Arāya Ventures", "Pierre-Antoine Dusoulier", "Alexis Renard", "Business Angels"],
-    "date": "2026-12-11"
-  },
-  {
-    "company": "Gojiberry AI",
-    "amount": 3.44,
-    "sectors": ["AI", "MarTech", "SaaS"],
-    "round": "Seed",
-    "hq": "Paris",
-    "investors": ["Y Combinator", "Rebel Fund", "Amino Capital", "TRAC", "MA7 Ventures", "Blast", "Kima Ventures"],
-    "date": "2026-12-11"
-  },
-  {
-    "company": "Valused",
-    "amount": 2.5,
-    "sectors": ["ClimateTech", "E-commerce", "Mobility"],
-    "round": "Series A",
-    "hq": "Paris",
-    "investors": ["GO Capital", "Arkéa Capital", "NCI"],
-    "date": "2026-12-11"
-  },
-  {
-    "company": "Runes Studio",
-    "amount": 2,
-    "sectors": ["Gaming", "Entertainment"],
-    "round": "Seed",
-    "hq": "Caen",
-    "investors": ["Bpifrance", "ForsVC", "PixCapital", "Leeroy Jenkins Kapital", "Agora Gaming Partners", "Business Angels"],
-    "date": "2026-12-11"
-  },
-  {
-    "company": "Casawatt",
-    "amount": 1.5,
-    "sectors": ["ClimateTech", "Mobility"],
-    "round": "Seed",
-    "hq": "Villeconin",
-    "investors": ["Femmes Business Angels"],
-    "date": "2026-12-11"
-  },
-  {
-    "company": "Mieux",
-    "amount": 0.3,
-    "sectors": ["HealthTech", "AI", "InsurTech"],
-    "round": "Pre-Seed",
-    "hq": "Paris",
-    "investors": ["InsurAngels", "Vessoa Private Equity"],
-    "date": "2026-12-11"
+    "company": "Solar Brother",
+    "amount": 0.15,
+    "sectors": ["ClimateTech", "CleanTech"],
+    "round": "Crowdfunding",
+    "hq": "Carnoules",
+    "investors": ["Crowdcube"],
+    "date": "2026-12-18"
   }
 ]
